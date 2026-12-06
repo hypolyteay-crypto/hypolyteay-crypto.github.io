@@ -1,0 +1,14 @@
+{
+  "name": "Reminder",
+  "short_name": "Reminder",
+  "description": "Vos rappels, vos échéances, sans bruit.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111311",
+  "theme_color": "#111311",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
